@@ -1,0 +1,5 @@
+NVIDIA GeForce RTX 5060 PCG, CPU fallback disabled
+0.01 TLS diff 6.01142e-20 weight_diff 0 weights           1           1           1           1           1           1 5.48786e-05
+0.01 GM diff 1.84985e-18 weight_diff 0 weights           1           1           1           1           1    0.999982 2.39046e-05
+1e-09 TLS diff 2.30338e-19 weight_diff 0 weights           1           1           1           1           1           1 5.48796e-05
+1e-09 GM diff 2.31375e-19 weight_diff 0 weights           1           1           1           1           1           1 2.39054e-05
